@@ -20,6 +20,6 @@ Diğerleri: [python-projeleri](https://github.com/gorkemustn/python-projeleri) �
 
 ## Kullandığım teknolojiler
 
-**Mobil:** Flutter, Dart, React Native, Capacitor
-**Web:** HTML, CSS, JavaScript, TypeScript, PHP, WordPress
-**Diğer:** Python, C#, SQLite, Git
+- **Mobil:** Flutter, Dart, React Native, Capacitor
+- **Web:** HTML, CSS, JavaScript, TypeScript, PHP, WordPress
+- **Diğer:** Python, C#, SQLite, Git
